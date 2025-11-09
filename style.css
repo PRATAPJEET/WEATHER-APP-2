@@ -1,0 +1,94 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+  background: linear-gradient(135deg, #f0f8ff 0%, #add8e6 100%);
+  color: #222;
+  transition: background 0.6s, color 0.5s;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 400px;
+  margin: 80px auto 40px;
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+.dark-mode {
+  background-color: #2a2a2a !important;
+  color: #e2e2e2 !important;
+}
+
+input,
+button {
+  padding: 10px;
+  margin: 10px 4px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+  cursor: pointer;
+}
+
+#darkModeToggle {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 100;
+  color: #222;
+  transition: color 0.3s;
+}
+
+body.dark-mode #darkModeToggle {
+  color: #e2e2e2;
+}
+
+.weather-emoji {
+  position: fixed;
+  font-size: 48px;
+  pointer-events: none;
+  animation-timing-function: linear;
+  user-select: none;
+  z-index: 5;
+}
+
+@keyframes moveRight {
+  0% {
+    left: -10%;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    left: 110%;
+    opacity: 0;
+  }
+}
+
+@keyframes moveDown {
+  0% {
+    top: -10%;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    top: 110%;
+    opacity: 0;
+  }
+}
+
+body.dark-mode {
+  background: linear-gradient(135deg, #232526 0%, #434343 100%);
+}
